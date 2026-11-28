@@ -34,3 +34,9 @@ java FileName
 
 ## Progress
 - Implementation: 3/50 problems solved
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
